@@ -62,3 +62,4 @@ Set the resonance compensation on day one and leave it on. New users push Q into
 Cytomic The Drop is a product of Cytomic. Windows 10 and 11, VST and AAX formats, and all trademarks referenced belong to their respective owners. Interface behavior and available filter models may differ between plugin versions.
 
 <!-- m:d879cc92f7 -->
+
